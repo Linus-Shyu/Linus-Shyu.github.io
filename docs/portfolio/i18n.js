@@ -49,23 +49,22 @@ window.PORTFOLIO_I18N = {
       ethersMeta: "B 站系列课"
     },
     disclosures: {
-      title: "安全披露",
-      lead: "在开源项目中负责任地发现并上报漏洞。每条都已复现、都被维护者确认，重要的已获 CVE 编号。",
-      mongoose: "<span class=\"disclosures__plain\">在一个被数百万 Node.js 应用使用的数据库库里，发现并上报了一个安全漏洞，获维护者确认、修复并具名致谢。</span> <strong>通过 <code>Schema.prototype.virtual()</code> 的原型污染。</strong>影响全部四条维护线，已在 <code>6.13.12 · 7.8.13 · 8.24.7 · 9.11.4</code> 修复，<a href=\"https://linusshyu.dev/2026/11/03/%E4%B8%80%E4%B8%AA%E8%A1%A5%E4%B8%81%E6%BC%8F%E6%8E%89%E5%9B%9B%E5%B9%B4-Mongoose%E5%8E%9F%E5%9E%8B%E6%B1%A1%E6%9F%93%E6%BC%8F%E6%B4%9E/\">技术分析</a>。",
-      youget: "向 <code>you-get</code> 报告了一处敏感信息泄露。获 MITRE CNA 分配编号，<a href=\"https://gist.github.com/Linus-Shyu/d45873b64a75ed35f44dfeb129c479e3\" target=\"_blank\" rel=\"noopener noreferrer\">技术报告与 PoC</a>。",
-      yougetId: "已分配 · 2026-11-06 · 待发布",
-      mongooseId: "已发布 · 2026-11-09",
-      cssselect: "深度嵌套的 <code>:is()</code> / <code>:not()</code> 选择器在编译时导致调用栈溢出。影响 1.0.0 至 7.0.0。维护者已接受，已请求 CVE，修复 PR 已提交；公告待发布。",
-      cheerio: "处理深度嵌套 HTML 时出现未捕获的 <code>RangeError</code> 与二次方解析耗时。已被维护者转入 <code>domutils</code> 与 <code>domhandler</code> 两个上游公告，并在两处获得署名。公告待发布。",
-      parse5: "序列化器在大约 22&nbsp;KB 嵌套标记时抛出未捕获的 <code>RangeError</code>，树构建呈二次方复杂度。在 8.0.1 上仍可复现。公告待发布。",
-      htmlparser2: "xml 模式下 <code>stack.unshift</code> 造成二次方 CPU 开销；仅影响 10.x 系列，后续版本已修复。",
-      foot: "以上漏洞均已在发布版本上复现后上报。"
+      "title": "安全披露",
+      "lead": "GitHub 的三份安全公告记录了我的贡献。日期采用上游项目首次发布公告的 UTC 日期。",
+      "foot": "在 GitHub 核对全部公开署名 →",
+      "youget": "另有一份关于 you-get 的个人报告，未计入以上三项 GitHub 署名。",
+      "domutils": "共同报告了 DOM 树遍历中的递归问题。GitHub 将我列为两名报告者之一。",
+      "domutilsId": "Reporter · 2026-12-03",
+      "csswhat": "报告了 CSS 选择器解析中的递归问题。GitHub 将我列为四名报告者之一。",
+      "csswhatId": "Reporter · 2026-12-03",
+      "mongoose": "分析并向维护者报告了 Mongoose 的原型污染问题。上游公告将我列为分析者。",
+      "mongooseId": "Analyst · 2026-11-02"
     },
     oss: {
       title: "开源贡献",
       mongoose: {
         role: "MongoDB 对象建模 · Node.js",
-        contrib: "安全研究 — 报告并分析 schema.virtual() 的原型污染"
+        contrib: "原型污染分析 · GitHub 公告署名 Analyst"
       },
       dsh: {
         role: "DeepSeek Harness macOS 客户端 · Dart",
@@ -73,6 +72,14 @@ window.PORTFOLIO_I18N = {
       }
     },
     projects: {
+      lightvoice: {
+      "title": "LightVoiceNet.",
+      "result": "macOS · PyTorch · MIT",
+      "subhead": "早上五点，开灯不用再摸黑找遥控器。",
+      "body": "我用 25,827 个参数的卷积网络在 Mac 上识别英文开关灯指令。SwiftUI 显示模型分数，程序通过局域网控制小米挂灯，并读回开关状态。",
+      "link": "阅读开发手记 →",
+      "code": "查看源码 →"
+    },
       heading: "核心项目",
       awardMark: "获奖",
       feelflow: {
@@ -230,25 +237,22 @@ window.PORTFOLIO_I18N = {
       ethersMeta: "Bilibili series"
     },
     disclosures: {
-      title: "Security disclosures",
-      lead: "Finding and responsibly reporting vulnerabilities in open-source software. Each was reproduced, confirmed by the maintainers, and — where it mattered — assigned a CVE.",
-      mongoose: "<span class=\"disclosures__plain\">Found and reported a vulnerability in a database library used by millions of Node.js applications — confirmed, fixed, and credited by the maintainers.</span> <strong>Prototype pollution via <code>Schema.prototype.virtual()</code>.</strong> Affected all four maintained lines, fixed in <code>6.13.12 · 7.8.13 · 8.24.7 · 9.11.4</code>; <a href=\"https://linusshyu.dev/2026/11/03/%E4%B8%80%E4%B8%AA%E8%A1%A5%E4%B8%81%E6%BC%8F%E6%8E%89%E5%9B%9B%E5%B9%B4-Mongoose%E5%8E%9F%E5%9E%8B%E6%B1%A1%E6%9F%93%E6%BC%8F%E6%B4%9E/\">technical write-up</a>.",
-      youget: "Reported a sensitive information exposure in <code>you-get</code>. Assigned a CVE by MITRE's CNA; <a href=\"https://gist.github.com/Linus-Shyu/d45873b64a75ed35f44dfeb129c479e3\" target=\"_blank\" rel=\"noopener noreferrer\">technical report &amp; PoC</a>.",
-      yougetId: "assigned · 2026-11-06 · pending publication",
-      mongooseId: "published · 2026-11-09",
-      cssselect: "Deeply nested selectors overflow the call stack while compiling. Accepted by the maintainer, CVE requested, fix PR submitted; advisory pending publication.",
-      cheerio: "Crashes and quadratic parsing on deeply nested HTML — retracked upstream as domutils and domhandler. Advisories pending publication.",
-      parse5: "Uncaught RangeError in the serializer and quadratic tree construction. Advisory pending publication.",
-      htmlparser2: "Quadratic CPU in xml mode via <code>stack.unshift</code> (fixed in 11.x)",
-      refparser: "Quadratic CPU in JSON pointer resolution when resolving <code>$ref</code> documents",
-      reported: "reported",
-      foot: "Every report was reproduced on a released version before submission."
+      "title": "Security disclosures",
+      "lead": "Three GitHub advisories credit my work. Dates refer to the original upstream publication in UTC.",
+      "foot": "View public credits on GitHub →",
+      "youget": "My separate report on you-get is outside the three GitHub credits above.",
+      "domutils": "I reported a recursion issue in DOM tree traversal. GitHub lists me as one of two reporters.",
+      "domutilsId": "Reporter · 2026-12-03",
+      "csswhat": "I reported a recursion issue in CSS selector parsing. GitHub lists me as one of four reporters.",
+      "csswhatId": "Reporter · 2026-12-03",
+      "mongoose": "I analyzed and reported a prototype pollution issue in Mongoose. The upstream advisory credits me as an analyst.",
+      "mongooseId": "Analyst · 2026-11-02"
     },
     oss: {
       title: "Open source",
       mongoose: {
         role: "MongoDB object modeling · Node.js",
-        contrib: "Security research — reported and analysed a prototype pollution via schema.virtual()"
+        contrib: "Prototype pollution analysis · Credited as Analyst"
       },
       dsh: {
         role: "DeepSeek Harness macOS client · Dart",
@@ -256,6 +260,14 @@ window.PORTFOLIO_I18N = {
       }
     },
     projects: {
+      lightvoice: {
+      "title": "LightVoiceNet.",
+      "result": "macOS · PyTorch · MIT",
+      "subhead": "At 5 a.m., I can turn on the light without hunting for the remote.",
+      "body": "A 25,827-parameter CNN recognizes English commands on my Mac. SwiftUI shows the scores, and the app checks the Xiaomi light’s power state after sending a command over the LAN.",
+      "link": "Read the build log (中文) →",
+      "code": "View source →"
+    },
       heading: "Core Projects",
       awardMark: "Award",
       feelflow: {

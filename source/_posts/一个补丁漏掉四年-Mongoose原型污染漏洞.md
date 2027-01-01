@@ -13,6 +13,8 @@ tags:
 
 ### 前言
 
+> 更新：本次报告对应 [CVE-2026-125118](https://github.com/advisories/GHSA-6972-9mcm-vhwj)。Mongoose 于 2026 年 11 月 2 日发布[项目公告](https://github.com/Automattic/mongoose/security/advisories/GHSA-6972-9mcm-vhwj)，在 Credits 中将我的 GitHub 账号 Linus-Shyu 列为 Analyst（分析者）。
+
 2026 年 10 月，我给 Mongoose 报告了一个原型污染漏洞。它是"补丁漏修"的典型样本：2022 年官方修过同类问题，但只修了其中一个入口，另一个入口一直没被防护，在 6、7、8、9 四条维护线上存活了大约四年。
 
 这篇记录写清楚三件事：漏洞是怎么找到的、为什么它值得修、以及修复长什么样。

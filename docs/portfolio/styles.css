@@ -2302,3 +2302,15 @@ html:not([data-theme="medialab"]) .about-photo.project-block--media {
     line-height: 1.5;
     color: var(--color-text-secondary);
 }
+
+#lightvoicenet {scroll-margin-top: 4rem}
+#lightvoicenet .lv-plot {display:grid;place-items:center;background:#fff}
+#lightvoicenet .lv-plot .project-image {width:100%;height:100%;object-fit:contain}
+.disclosures__notes a {color:inherit;text-underline-offset:.22em}
+@media (max-width:560px) {
+  .disclosures__item {gap:.65rem}
+  .disclosures__item .disclosures__desc {order:1}
+  .disclosures__item .disclosures__idcell {order:2;justify-self:start;align-items:start}
+  .disclosures__item .disclosures__ids {flex-flow:row wrap;justify-content:start}
+  .disclosures__notes {padding-right:2.2rem}
+}

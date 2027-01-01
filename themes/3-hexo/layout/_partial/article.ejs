@@ -1,3 +1,4 @@
+<% if (post.slug === 'Light') { %><%- partial('_partial/lightvoice-style') %><% } %>
 <article id="<%= post.layout %>-<%= post.slug %>" class="article article-type-<%= post.layout %>" itemscope itemprop="blogPost">
     <% if (post.title){ %>
         <h1 class="article-title"><%= post.title %></h1>

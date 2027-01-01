@@ -1,0 +1,30 @@
+<style>
+#post-Light .article-entry {font-variant-numeric:tabular-nums}
+#post-Light .article-entry table {width:100%;margin:1.3em auto;border-collapse:collapse}
+#post-Light .article-entry :is(th,td) {vertical-align:middle;line-height:1.6;padding:9px 12px!important;text-align:left}
+#post-Light .article-entry [align="right"] {text-align:right}
+#post-Light .article-entry [align="center"] {text-align:center}
+#post-Light .article-entry .mermaid {margin:1.6em auto;text-align:center}
+#post-Light .mermaid svg {display:block;margin:auto;max-width:100%;height:auto}
+#post-Light .mermaid svg p {margin:0!important;padding:0!important;line-height:1.45!important;text-indent:0}
+#post-Light .article-entry pre {overflow:visible;white-space:normal}
+#post-Light .article-entry pre>code {display:block;box-sizing:border-box;padding:30px 15px 14px!important;white-space:pre;overflow:auto;line-height:1.65;font-family:Menlo,Consolas,monospace;font-size:14px}
+#post-Light .article-entry pre>code.text {padding:14px!important;color:#203948;background:#edf3f6;border-radius:6px}
+#post-Light pre>code.text~.code-embed {display:none!important}
+#post-Light .article-entry .lv-grid {display:grid;grid-template-columns:repeat(4,1fr) 1.4fr repeat(2,1fr);max-width:360px;margin:20px auto;align-items:center;text-align:center;font:16px/2 Menlo,monospace}
+#post-Light .lv-grid span:nth-child(5) {grid-area:1/5/5/6}
+#post-Light .lv-grid b {color:#05766d}
+#post-Light .lv-grid .out {grid-area:2/6/4/8;display:grid;grid-template-columns:1fr 1fr;background:#e2f6f1}
+#post-Light .lv-grid .row {display:grid;grid-column:1/5;grid-template-columns:repeat(4,1fr)}
+#post-Light .lv-grid .row:nth-child(2) {border-bottom:1px solid #9faeba}
+#post-Light .lv-grid .row :nth-child(2) {border-right:1px solid #9faeba}
+#post-Light .article-entry table:has(th:first-child[align="center"]) {table-layout:fixed}
+#post-Light .article-entry pre code {tab-size:4}
+#post-Light .mermaid svg {margin-inline:auto!important}
+@media(max-width:760px){
+#post-Light .article-entry :is(th,td){padding:7px 5px!important;font-size:13px;overflow-wrap:normal;word-break:normal}
+#post-Light .article-entry pre>code{font-size:12px!important;padding-inline:8px!important;white-space:pre-wrap!important;overflow-wrap:anywhere}
+#post-Light .article-entry pre>code.text{padding:10px 5px!important}
+#post-Light .article-entry td:is([align="center"],[align="right"]){white-space:nowrap}
+}
+</style>

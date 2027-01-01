@@ -298,24 +298,22 @@
         }
         <% } %>
         <% if (theme.mermaid.on) { %>
-        /* 渲染*/
-        function HTMLDecode(text) {
-            var temp = document.createElement("div");
-            temp.innerHTML = text;
-            var output = temp.innerText || temp.textContent;
-            temp = null;
-            return output;
+        document.querySelectorAll('pre code.language-mermaid, pre code.mermaid, pre.mermaid, figure.highlight.mermaid').forEach(function (block) {
+            var diagram = document.createElement('div');
+            diagram.className = 'mermaid';
+            diagram.textContent = (block.querySelector('.code pre') || block).textContent.trim();
+            (block.closest('pre') || block).replaceWith(diagram);
+        });
+        if (document.querySelector('.mermaid:not([data-processed])')) {
+            window.loadBlogMermaid = window.loadBlogMermaid || $.getScript("<%= theme.mermaid.cdn %>").then(function () {
+                window.mermaid.initialize(<%- JSON.stringify(theme.mermaid.options) %>);
+            });
+            window.loadBlogMermaid.then(function () {
+                return window.mermaid.run();
+            }).catch(function (error) {
+                console.error('Mermaid render failed', error);
+            });
         }
-        if (window.mermaid){
-            window.mermaid = null
-        }
-        $.getScript("<%=theme.mermaid.cdn%>", function () {
-            var mermaidOptions = JSON.parse(HTMLDecode("<%=JSON.stringify(theme.mermaid.options) %>"))
-            if (window.mermaid) {
-                mermaid.initialize(mermaidOptions)
-                mermaid.contentLoaded()
-            }
-        })
         <% } %>
     }
 
