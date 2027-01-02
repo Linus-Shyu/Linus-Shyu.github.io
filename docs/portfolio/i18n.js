@@ -77,6 +77,7 @@ window.PORTFOLIO_I18N = {
       "subhead": "早上五点，开灯不用再摸黑找遥控器。",
       "body": "我用 25,827 个参数的卷积网络在 Mac 上识别英文开关灯指令。SwiftUI 显示模型分数，程序通过局域网控制小米挂灯，并读回开关状态。",
       "link": "阅读开发手记 →",
+      "weights": "下载模型 →",
       "code": "查看源码 →"
     },
       heading: "核心项目",
@@ -264,6 +265,7 @@ window.PORTFOLIO_I18N = {
       "subhead": "At 5 a.m., I can turn on the light without hunting for the remote.",
       "body": "A 25,827-parameter CNN recognizes English commands on my Mac. SwiftUI shows the scores, and the app checks the Xiaomi light’s power state after sending a command over the LAN.",
       "link": "Read the build log (中文) →",
+      "weights": "Download model →",
       "code": "View source →"
     },
       heading: "Core Projects",
